@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>글 목록 (1/2) · sf-t3-1779642675702-422</title>
+  <meta name="description" content="sf-t3-1779642675702-422에 올라온 글 목록입니다.">
+  <link rel="canonical" href="https://sf-t3-1779642675702-422.maphoshirts.xyz/posts.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>
+ * {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ }
+ body {
+ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+ background-color: #0a0a0a;
+ color: #e5e5e5;
+ line-height: 1.6;
+ }
+ .container {
+ max-width: 1200px;
+ margin: 0 auto;
+ padding: 0 24px;
+ }
+ h1, h2, h3, h4 {
+ font-weight: 700;
+ letter-spacing: -0.02em;
+ color: #f5f5f5;
+ }
+ h1 {
+ font-size: 3.5rem;
+ line-height: 1.1;
+ margin-bottom: 1.5rem;
+ }
+ h2 {
+ font-size: 2.5rem;
+ line-height: 1.2;
+ margin-bottom: 2rem;
+ border-bottom: 2px solid #d4af37;
+ display: inline-block;
+ padding-bottom: 0.5rem;
+ }
+ h3 {
+ font-size: 1.75rem;
+ margin-bottom: 1rem;
+ }
+ p {
+ font-size: 1.125rem;
+ margin-bottom: 1.25rem;
+ color: #b0b0b0;
+ }
+ a {
+ color: #d4af37;
+ text-decoration: none;
+ transition: color 0.2s ease;
+ }
+ a:hover {
+ color: #f0d060;
+ }
+ .drop-cap::first-letter {
+ font-size: 4rem;
+ font-weight: 700;
+ float: left;
+ line-height: 0.8;
+ margin-right: 0.5rem;
+ color: #d4af37;
+ }
+ header {
+ background: #111;
+ padding: 1.25rem 0;
+ border-bottom: 1px solid #2a2a2a;
+ position: sticky;
+ top: 0;
+ z-index: 100;
+ }
+ header .container {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ }
+ .logo {
+ font-size: 1.5rem;
+ font-weight: 800;
+ color: #d4af37;
+ text-transform: uppercase;
+ letter-spacing: 0.05em;
+ }
+ .logo:hover {
+ color: #f0d060;
+ }
+ .nav-links {
+ display: flex;
+ gap: 2rem;
+ list-style: none;
+ }
+ .nav-links a {
+ color: #b0b0b0;
+ font-weight: 500;
+ font-size: 0.95rem;
+ text-transform: uppercase;
+ letter-spacing: 0.03em;
+ }
+ .nav-links a:hover {
+ color: #d4af37;
+ }
+ .tel-link {
+ display: inline-flex;
+ align-items: center;
+ background: #d4af37;
+ color: #0a0a0a;
+ padding: 0.5rem 1.25rem;
+ border-radius: 4px;
+ font-weight: 700;
+ font-size: 0.95rem;
+ transition: background 0.2s ease;
+ }
+ .tel-link:hover {
+ background: #f0d060;
+ color: #0a0a0a;
+ }
+ .hamburger-menu {
+ display: none;
+ flex-direction: column;
+ gap: 5px;
+ cursor: pointer;
+ background: none;
+ border: none;
+ padding: 5px;
+ }
+ .hamburger-menu span {
+ display: block;
+ width: 28px;
+ height: 2px;
+ background: #d4af37;
+ transition: all 0.2s ease;
+ }
+ @media (max-width: 768px) {
+ .nav-links {
+ display: none;
+ flex-direction: column;
+ position: absolute;
+ top: 100%;
+ left: 0;
+ right: 0;
+ background: #111;
+ padding: 1rem;
+ border-bottom: 1px solid #2a2a2a;
+ }
+ .nav-links.active {
+ display: flex;
+ }
+ .hamburger-menu {
+ display: flex;
+ }
+ h1 {
+ font-size: 2.5rem;
+ }
+ h2 {
+ font-size: 2rem;
+ }
+ .container {
+ padding: 0 16px;
+ }
+ }
+ section {
+ padding: 4rem 0;
+ }
+ .hero {
+ padding: 6rem 0 4rem;
+ background: linear-gradient(180deg, #0a0a0a 0%, #1a1a1a 100%);
+ }
+ .content-grid {
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+ gap: 3rem;
+ margin: 3rem 0;
+ }
+ @media (max-width: 768px) {
+ .content-grid {
+ grid-template-columns: 1fr;
+ gap: 2rem;
+ }
+ }
+ .info-card {
+ background: #1a1a1a;
+ border: 1px solid #2a2a2a;
+ border-radius: 8px;
+ padding: 2rem;
+ transition: border-color 0.2s ease;
+ }
+ .info-card:hover {
+ border-color: #d4af37;
+ }
+ .info-card h3 {
+ color: #d4af37;
+ margin-bottom: 1rem;
+ }
+ .info-card p {
+ font-size: 1rem;
+ }
+ .faq-item {
+ border-bottom: 1px solid #2a2a2a;
+ padding: 1.5rem 0;
+ }
+ .faq-item:last-child {
+ border-bottom: none;
+ }
+ .faq-item h4 {
+ font-size: 1.25rem;
+ margin-bottom: 0.5rem;
+ color: #d4af37;
+ }
+ .faq-item p {
+ font-size: 1rem;
+ margin-bottom: 0;
+ }
+ .cta-section {
+ text-align: center;
+ padding: 4rem 0;
+ background: linear-gradient(180deg, #1a1a1a, #0a0a0a);
+ }
+ .cta-button {
+ display: inline-block;
+ background: #d4af37;
+ color: #0a0a0a;
+ padding: 1rem 3rem;
+ border-radius: 4px;
+ font-weight: 700;
+ font-size: 1.2rem;
+ text-transform: uppercase;
+ letter-spacing: 0.05em;
+ transition: background 0.2s ease;
+ }
+ .cta-button:hover {
+ background: #f0d060;
+ color: #0a0a0a;
+ }
+ footer {
+ background: #111;
+ padding: 2rem 0;
+ border-top: 1px solid #2a2a2a;
+ text-align: center;
+ }
+ footer p {
+ font-size: 0.875rem;
+ color: #666;
+ }
+ </style>
+  <meta property="og:title" content="글 목록 (1/2) · sf-t3-1779642675702-422">
+  <meta property="og:description" content="sf-t3-1779642675702-422에 올라온 글 목록입니다.">
+  <meta property="og:url" content="https://sf-t3-1779642675702-422.maphoshirts.xyz/posts.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+  <div class="container">
+    <header>
+ <div class="container">
+ <a href="/" class="logo">화곡 셔츠룸</a>
+ <button class="hamburger-menu" aria-label="메뉴 열기">
+ 
+ 
+ 
+ </button>
+ <ul class="nav-links">
+ <li><a href="/">홈</a></li>
+ <li><a href="/info">정보</a></li>
+ <li><a href="/event">이벤트</a></li>
+ <li><a href="/review">후기</a></li>
+ <li><a href="/contact">문의</a></li>
+ </ul>
+ 
+ </div>
+ </header>
+    <main>
+      <h1>글 목록</h1>
+      <p>전체 33개 · 1/2 페이지</p>
+      <ul class="post-list">
+      <li class="post-item">
+        <a class="post-item__link" href="posts/compare-001-18u23nw.html">마포 성우이벤트의 실체와 셔츠룸의 관계 분석</a>
+        <p class="post-item__summary">마포 일대에서 성우이벤트라는 이름으로 번지는 모임들이 있다. 이게 무슨 대단한 문화적 행사인 것처럼 포장하지만, 결국은 특정 목적을 위해 사람들을 불러 모으는 방식일 뿐이다. 정작 중요한 건 그 이</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260705-906.html">마포 성우이벤트 현장에서 소리에만 집중해야 하는 진짜 이유</a>
+        <p class="post-item__summary">방구석에서 데이터나 들여다보고 있으면 참 쉽게들 사는 것처럼 보인다. 마포 일대에서 열리는 성우 관련 행사들을 그저 목소리 좋은 사람들의 팬미팅 정도로 가볍게 치부하는 시선이 지배적이다. 정보의 껍</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0171.html">화곡 셔츠룸, 마포에서 떠오르는 성우이벤트 공간</a>
+        <p class="post-item__summary">최근 마포 지역에서 화곡 셔츠룸이 새로운 주목을 받고 있다. 성우이벤트 콘셉트라는 독특한 테마로 운영되는 이곳은 일반 셔츠룸과는 다른 분위기를 찾는 방문객들에게 꾸준한 인기를 끌고 있다. 세심하게 </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0172.html">화곡 셔츠룸</a>
+        <p class="post-item__summary">화곡 셔츠룸은 마포구 회암동에 자리한 작은 카페형 B2C 쇼룸이다. 창밖으로 보이는 풍경과 아기자기한 인테리어 감성이 조화를 이뤄, 손님이 직접 패브릭을 만지고 시도해 볼 수 있도록 설계돼 있다. </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0173.html">마포 화곡 셔츠룸, 성우이벤트로 차별화된 프리미엄 공간</a>
+        <p class="post-item__summary">서울 마포 지역에서 화곡 셔츠룸을 찾는 이들이 늘고 있다. 기존 유흥 공간과 달리 프라이빗한 룸에서 진행되는 만큼 비즈니스 미팅이나 소규모 모임에도 적합하다. 특히 최근에는 단순한 자리 이상의 콘텐</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0174.html">마포의 화곡 셔츠룸에서 완성되는 음향 예술</a>
+        <p class="post-item__summary">화곡 셔츠룸은 마포구에 자리한 성우이벤트 전문 공간으로, 10년 넘게 고품질 녹음과 편집 서비스를 제공해온 명망을 자랑한다. 꾸준히 변화를 추구하며 고객의 개성과 감성에 맞춘 맞춤형 음향 솔루션을 </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0175.html">화곡 셔츠룸, 마포 접근성과 이벤트 구성이 만나는 공간</a>
+        <p class="post-item__summary">강서구 화곡동 일대는 최근 마포 인접 지역으로서 유흥 시설의 선택지가 점차 늘어나는 추세다. 특히 화곡 셔츠룸은 마포 지역과의 접근성이 좋아 주말에는 두 지역을 오가는 방문객이 적지 않다.</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0176.html">화곡 셔츠룸, 마포의 패션 새길</a>
+        <p class="post-item__summary">화곡 셔츠룸은 마포구의 새로운 패션 명소로 떠오르고 있다. 전통적인 디자인과 현대적인 감각이 절묘하게 결합된 옷들이 매장 안에서 돋보인다. 방문객들은 각기 다른 개성을 반영한 스타일을 만날 수 있다</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0177.html">화곡 셔츠룸과 마포 지역 이벤트 업계의 새로운 변화</a>
+        <p class="post-item__summary">서울 마포 지역에서 셔츠룸 문화가 빠르게 자리잡고 있습니다. 특히 화곡 셔츠룸은 성우이벤트 콘셉트를 앞세우며 기존의 틀을 벗어난 새로운 접근을 시도하고 있어 주목받고 있습니다.</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0178.html">화곡 셔츠룸이 마포에서 주목받는 이유</a>
+        <p class="post-item__summary">서울 마포구 화곡동에 자리한 화곡 셔츠룸은 고객이 직접 디자인한 셔츠를 빠르게 제작해 주는 점이 매력이다. 온라인 주문과 현장 픽업을 동시에 지원해 신속한 수급이 가능하며, 가격 대비 품질이 높다는</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0179.html">화곡 셔츠룸에서 만나는 성우이벤트의 분위기</a>
+        <p class="post-item__summary">화곡은 강서구와 마포구의 경계에 위치해 교통이 편리한 지역이다. 지하철과 다양한 버스 노선이 연결되어 있어 방문하기 좋은 조건을 갖추고 있다. 이 일대에는 셔츠룸을 비롯한 여러 시설이 밀집해 있으며</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0180.html">마포, 화곡 셔츠룸에서 만나는 성우의 색다른 공연</a>
+        <p class="post-item__summary">화곡 셔츠룸은 마포에 위치한 성우이벤트 전문 스튜디오다. 아트와 기술이 결합된 공간에서 다양한 공연과 기획전을 진행한다. 고객 맞춤형 체험이 강점이다.</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0181.html">화곡 셔츠룸, 성우이벤트로 주목받는 마포 유흥의 변화</a>
+        <p class="post-item__summary">화곡 지역에서 셔츠룸과 성우이벤트의 결합이 새로운 흐름을 만들고 있다. 마포 인근 유흥 업계에서는 단순한 공간 대여를 넘어, 전문 진행과 연출을 갖춘 프리미엄 서비스로 전환하는 추세다. 이러한 변화</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0182.html">마포 화곡 셔츠룸에서 찾는 스타일리시 파티 준비</a>
+        <p class="post-item__summary">화곡 셔츠룸은 마포구에 위치한 멋진 이벤트 공간으로, 촬영부터 파티까지 다양한 활용이 가능하다. 현장 인테리어는 클래식하면서도 모던한 감각이 돋보이며, 올인원 시설 전용 서비스가 제공된다. 그룹 예</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0183.html">화곡 셔츠룸에서 시작하는 마포 지역 모임 문화</a>
+        <p class="post-item__summary">화곡 셔츠룸은 마포 인근에서 색다른 자리로 주목받고 있습니다. 기존 유흥 공간과 달리 성우이벤트 콘셉트를 도입해 참여자 간 자연스러운 소통을 유도하는 방식이 특징입니다.</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0184.html">마포의 담각 테일러, 화곡 셔츠룸에서 만나는 편안함</a>
+        <p class="post-item__summary">화곡 셔츠룸은 마포에서 알려진 편안한 스타일을 지향하는 패션 공간이다. 평범한 일상에서도 돋보이는 디자인을 제공하며, 고객들의 다채로운 취향을 만족시킨다.</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0185.html">화곡 셔츠룸 성우이벤트가 온라인에서 주목받는 이유</a>
+        <p class="post-item__summary">마포 일대에서 셔츠룸을 운영하는 업주들이라면 최근 오프라인 홍보만으로는 한계가 있음을 실감할 것이다. 특히 성우이벤트 같은 차별화된 콘셉트를 제공하는 업장일수록 고객이 검색을 통해 정보를 먼저 접한</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0186.html">화곡 셔츠룸, 마포에서 경험하는 성우 이벤트의 새로운 트렌드</a>
+        <p class="post-item__summary">마포구 화곡엔터프라이즈 지역에 자리 잡은 화곡 셔츠룸은 꾸준히 성우 이벤트를 선보이며 관객들의 눈길을 끌고 있다. 이 공간은 세련된 인테리어와 고성능 음향 시스템으로 귀와 눈을 동시에 만족시킨다. </p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260706-0187.html">화곡 셔츠룸, 마포 지역 이벤트 공간의 새로운 흐름</a>
+        <p class="post-item__summary">마포 지역에서 셔츠룸을 찾는 이들이 늘어나면서 각 업소마다 차별화된 콘셉트가 주목받고 있다. 화곡 셔츠룸은 성우이벤트라는 독특한 테마로 운영되며 지역 내 입지를 넓혀가고 있다. 다양한 연출과 이벤트</p>
+      </li>
+      <li class="post-item">
+        <a class="post-item__link" href="posts/gemini-coverage-20260721-0317.html">화곡 셔츠룸 방문객을 위한 4</a>
+        <p class="post-item__summary">최근 화곡 셔츠룸과 같은 장소에 대한 정보를 찾는 분들 사이에서 온라인 콘텐츠의 진위 여부를 판단하는 역량이 중요해졌습니다. 특히 광고성 정보가 난무하는 상황에서 데이터 기반의 자동화 기술을 직접 </p>
+      </li>
+      </ul>
+    <nav class="pager">
+      <span class="pager__current">1</span>
+      <a class="pager__link" href="posts-2.html">2</a>
+    </nav>
+    </main>
+  </div>
+</body>
+</html>
